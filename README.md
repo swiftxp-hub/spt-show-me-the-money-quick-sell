@@ -1,5 +1,5 @@
 ___
-> This build targets **SPT 4.1.2** (compatible with the 4.1.x line). It is not compatible with SPT 4.0.x.
+> This build targets **SPT 4.1.5** (compatible with the 4.1.x line). It is not compatible with SPT 4.0.x.
 ___
 
 #### What does it do?
@@ -26,7 +26,7 @@ Extract the contents of the `.zip` or `.7z` file into your SPT directory with al
 
 After that, you should find exactly this file in your SPT installation:
 ```
-- C:\yourSPTfolder\BepInEx\plugins\com.swiftxp.spt.showmethemoney.quicksell\SwiftXP.SPT.ShowMeTheMoney.QuickSell.Client.dll
+- C:\yourSPTfolder\BepInEx\plugins\SwiftXP.SPT.ShowMeTheMoney.QuickSell.dll
 ```
 
 #### SPT 3.11.x Installation 

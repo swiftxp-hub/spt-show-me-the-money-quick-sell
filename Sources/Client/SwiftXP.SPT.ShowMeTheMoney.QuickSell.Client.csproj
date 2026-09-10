@@ -3,7 +3,7 @@
     <TargetFramework>netstandard2.1</TargetFramework>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
-    <Version>2.4.0</Version>
+    <Version>3.0.1</Version>
 
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>false</Prefer32Bit>
@@ -75,6 +75,6 @@
     </ItemGroup>
 
     <Copy SourceFiles="@(PublishedFiles)"
-      DestinationFolder="$(MSBuildProjectDirectory)/../../Publish/BepInEx/plugins/com.swiftxp.spt.showmethemoney.quicksell" />
+      DestinationFolder="$(MSBuildProjectDirectory)/../../Publish/BepInEx/plugins" />
   </Target>
 </Project>
