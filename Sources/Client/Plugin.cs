@@ -6,9 +6,9 @@ using SwiftXP.SPT.ShowMeTheMoney.QuickSell.Client.Patches;
 
 namespace SwiftXP.SPT.ShowMeTheMoney.QuickSell.Client;
 
-[BepInPlugin("com.swiftxp.spt.showmethemoney.quicksell", MyPluginInfo.PLUGIN_NAME, MyPluginInfo.PLUGIN_VERSION)]
+[BepInPlugin("com.dark.spt.showmethemoney.quicksell", MyPluginInfo.PLUGIN_NAME, MyPluginInfo.PLUGIN_VERSION)]
 [BepInDependency("com.SPT.custom", "4.1.0")]
-[BepInDependency("com.swiftxp.spt.showmethemoney", "2.6.0")]
+[BepInDependency("com.dark.spt.showmethemoney", "3.0.2")]
 [BepInDependency("com.tyfon.uifixes", BepInDependency.DependencyFlags.SoftDependency)]
 [BepInProcess("EscapeFromTarkov.exe")]
 public class Plugin : BaseUnityPlugin
